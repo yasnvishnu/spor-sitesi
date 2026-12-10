@@ -103,7 +103,8 @@ export default function ExercisesPage() {
   const selectedSecondary = watchedSecondary ?? [];
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const normalize = (value: string) => value.toLocaleLowerCase("tr-TR").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i");
+    const q = normalize(query.trim());
     return allExercises.filter((ex) => {
       if (onlyCustom && !ex.isCustom) return false;
       if (muscleFilter !== "Tümü" && ex.primaryMuscle !== muscleFilter)
@@ -114,9 +115,7 @@ export default function ExercisesPage() {
         return false;
       if (
         q &&
-        !ex.name.toLowerCase().includes(q) &&
-        !ex.description.toLowerCase().includes(q) &&
-        !ex.primaryMuscle.toLowerCase().includes(q)
+        !normalize([ex.name, ex.description, ex.primaryMuscle, ...ex.secondaryMuscles, ex.equipment].join(" ")).includes(q)
       ) {
         return false;
       }
