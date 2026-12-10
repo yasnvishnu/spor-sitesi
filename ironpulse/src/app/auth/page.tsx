@@ -81,7 +81,7 @@ export default function AuthPage() {
   return (
     <div className="min-h-screen bg-[var(--bg)] text-[var(--text)] flex flex-col lg:flex-row">
       {/* Left Brand Showcase */}
-      <div className="relative flex-1 flex flex-col justify-between p-6 sm:p-10 lg:p-14 border-b lg:border-b-0 lg:border-r border-[var(--border)] bg-gradient-to-br from-[#090b0e] via-[#0e1217] to-[#111910]">
+      <div className="ip-auth-brand relative flex-1 flex flex-col justify-between p-6 sm:p-10 lg:p-14 border-b lg:border-b-0 lg:border-r border-[var(--border)] ">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--accent)] text-[var(--accent-fg)] shadow-[0_0_24px_-4px_rgba(184,255,60,0.55)]">
@@ -92,18 +92,18 @@ export default function AuthPage() {
                 IRON<span className="text-[var(--accent)]">PULSE</span>
               </span>
               <p className="text-[11px] text-[var(--muted)]">
-                Personal Fitness Management System
+                Kişisel performans platformu
               </p>
             </div>
           </div>
           <Badge variant={backendMode === "supabase" ? "emerald" : "lime"}>
             {backendMode === "supabase"
-              ? "Supabase PostgreSQL + RLS"
+              ? "Bulut hesabı"
               : "Yerel Çalışma Modu"}
           </Badge>
         </div>
 
-        <div className="my-10 lg:my-0 max-w-xl space-y-6">
+        <div className="my-8 lg:my-0 max-w-xl space-y-6">
           <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.08]">
             Antrenman, kilo ve{" "}
             <span className="text-[var(--accent)]">kişisel rekorların</span> tek
@@ -115,7 +115,7 @@ export default function AuthPage() {
             veriye dayalı ilerleme kaydet.
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+          <div className="hidden sm:grid grid-cols-3 gap-3 pt-2">
             <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)]/80 p-4">
               <Dumbbell className="h-5 w-5 text-[var(--accent)] mb-2" />
               <p className="text-xs font-semibold">Canlı Set Takibi</p>
@@ -153,13 +153,13 @@ export default function AuthPage() {
       </div>
 
       {/* Right Auth Form */}
-      <div className="w-full lg:w-[480px] flex items-center justify-center p-6 sm:p-10">
+      <div className="w-full lg:w-[480px] xl:w-[540px] flex items-center justify-center p-6 sm:p-10">
         <Card className="w-full max-w-md border-[var(--border)] bg-[var(--surface)]">
           <CardHeader>
-            <CardTitle className="text-xl">Hesabına Eriş</CardTitle>
+            <CardTitle className="text-xl">IronPulse’a hoş geldin</CardTitle>
             <CardDescription>
               {backendMode === "supabase"
-                ? "Supabase Auth hesabınla giriş yap veya yeni hesap oluştur."
+                ? "Gelişimini takip etmek için giriş yap veya yeni bir hesap oluştur."
                 : "Yerel hesabınla giriş yap veya hesap açmadan hızlı çalışma alanını başlat."}
             </CardDescription>
           </CardHeader>

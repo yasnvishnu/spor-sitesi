@@ -138,9 +138,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 <Link
                   key={item.href}
                   href={item.href}
+                  aria-current={isActive ? "page" : undefined}
                   onClick={() => setMobileMenuOpen(false)}
                   className={cn(
-                    "group flex items-center justify-between rounded-xl px-3 py-2.5 text-sm font-medium transition-all",
+                    "ip-nav-link group flex items-center justify-between rounded-xl px-3 py-2.5 text-sm font-medium transition-all",
                     isActive
                       ? "bg-[var(--accent-soft)] text-[var(--accent)] border border-[var(--accent)]/25 shadow-sm"
                       : "text-[var(--muted)] hover:bg-[var(--surface-2)] hover:text-[var(--text)] border border-transparent"
@@ -175,7 +176,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen flex bg-[var(--bg)] text-[var(--text)]">
       {/* Desktop Sidebar */}
-      <aside className="hidden lg:flex lg:w-64 lg:flex-col lg:fixed lg:inset-y-0 border-r border-[var(--border)] bg-[var(--surface)] z-30">
+      <aside className="ip-sidebar hidden lg:flex lg:w-64 lg:flex-col lg:fixed lg:inset-y-0 border-r border-[var(--border)] bg-[var(--surface)] z-30">
         <div className="flex items-center justify-between px-5 h-16 border-b border-[var(--border)]">
           <Link href="/" className="flex items-center gap-2.5 group">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--accent)] text-[var(--accent-fg)] font-bold shadow-[0_0_20px_-4px_rgba(184,255,60,0.5)] transition-transform group-hover:scale-105">
@@ -186,7 +187,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 IRON<span className="text-[var(--accent)]">PULSE</span>
               </span>
               <span className="text-[10px] font-medium text-[var(--muted)] tracking-wider uppercase">
-                Performance OS
+                Performans merkezi
               </span>
             </div>
           </Link>
@@ -214,7 +215,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               variant={backendMode === "supabase" ? "emerald" : "outline"}
               className="text-[10px]"
             >
-              {backendMode === "supabase" ? "Supabase Cloud" : "Yerel Depolama"}
+              {backendMode === "supabase" ? "Bulut depolama" : "Yerel Depolama"}
             </Badge>
             <button
               type="button"
@@ -304,6 +305,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       {/* Main Content Area */}
       <div className="flex-1 lg:pl-64 flex flex-col min-w-0">
+        <header className="ip-desktop-header hidden lg:flex items-center justify-between px-8 h-16 border-b border-[var(--border)]">
+          <div className="flex items-center gap-2 text-sm text-[var(--muted)]">
+            <span>IronPulse</span><ChevronRight className="h-3.5 w-3.5" />
+            <span className="font-semibold text-[var(--text)]">{NAV_GROUPS.flatMap(group => group.items).find(item => item.href === pathname)?.label || "Çalışma alanı"}</span>
+          </div>
+          <Link href="/profile" className="flex items-center gap-3 text-sm font-medium">
+            <span className="text-[var(--muted)]">{vault.profile.fullName || user.fullName}</span>
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--accent-soft)] text-[var(--accent)] font-bold">{initials || "SP"}</span>
+          </Link>
+        </header>
         {/* Mobile Header */}
         <header className="sticky top-0 z-20 flex lg:hidden items-center justify-between h-14 px-4 border-b border-[var(--border)] bg-[var(--surface)]/90 backdrop-blur-md">
           <Link href="/" className="flex items-center gap-2">
@@ -421,7 +432,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         ) : null}
 
         {/* Page Container */}
-        <main className="flex-1 px-4 sm:px-6 lg:px-8 py-6 pb-24 lg:pb-10">
+        <main className="flex-1 px-4 sm:px-6 lg:px-8 py-6 pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-10">
           <div className="mx-auto max-w-7xl">{children}</div>
         </main>
       </div>
@@ -429,7 +440,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {/* Mobile Bottom Quick Nav */}
       <nav
         aria-label="Mobil hızlı menü"
-        className="fixed bottom-0 inset-x-0 z-30 flex lg:hidden items-center justify-around border-t border-[var(--border)] bg-[var(--surface)]/95 backdrop-blur-md px-2 py-1.5 pb-[max(0.375rem,env(safe-area-inset-bottom))]"
+        className="fixed bottom-0 inset-x-0 z-30 flex lg:hidden items-center justify-around border-t border-[var(--border)] ip-mobile-nav bg-[var(--surface)]/95 backdrop-blur-md px-2 py-1.5 pb-[max(0.375rem,env(safe-area-inset-bottom))]"
       >
         {MOBILE_QUICK_TABS.map((tab) => {
           const Icon = tab.icon;
@@ -441,9 +452,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Link
               key={tab.href}
               href={tab.href}
+              aria-current={active ? "page" : undefined}
               className={cn(
-                "flex flex-col items-center gap-0.5 rounded-xl px-3 py-1.5 text-[11px] font-semibold transition-colors",
-                active ? "text-[var(--accent)]" : "text-[var(--muted)]"
+                "flex flex-col items-center gap-1 rounded-xl px-2 sm:px-3 py-2 text-[11px] font-semibold transition-colors",
+                active ? "bg-[var(--accent-soft)] text-[var(--accent)]" : "text-[var(--muted)]"
               )}
             >
               <Icon className="h-4 w-4" />
@@ -454,7 +466,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <button
           type="button"
           onClick={() => setMobileMenuOpen(true)}
-          className="flex flex-col items-center gap-0.5 rounded-xl px-3 py-1.5 text-[11px] font-semibold text-[var(--muted)] cursor-pointer"
+          className="flex flex-col items-center gap-1 rounded-xl px-2 sm:px-3 py-2 text-[11px] font-semibold text-[var(--muted)] cursor-pointer"
         >
           <Menu className="h-4 w-4" />
           <span>Tümü</span>

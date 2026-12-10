@@ -35,7 +35,7 @@ export function StatCard({
   return (
     <div
       className={cn(
-        "group relative overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 sm:p-5 transition-all duration-150 hover:border-[var(--accent)]/40",
+        "ip-stat group relative overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 sm:p-5 transition-all duration-150 hover:border-[var(--accent)]/40",
         accent && "border-[var(--accent)]/35 bg-gradient-to-br from-[var(--surface)] to-[var(--accent-soft)]",
         className
       )}
@@ -44,7 +44,7 @@ export function StatCard({
         <span className="text-xs font-medium text-[var(--muted)]">{label}</span>
         <div
           className={cn(
-            "flex h-8 w-8 items-center justify-center rounded-lg border transition-colors",
+            "flex h-10 w-10 items-center justify-center rounded-lg border transition-colors",
             accent
               ? "border-[var(--accent)]/30 bg-[var(--accent-soft)] text-[var(--accent)]"
               : "border-[var(--border)] bg-[var(--surface-2)] text-[var(--muted)] group-hover:text-[var(--accent)]"
@@ -53,7 +53,7 @@ export function StatCard({
           <Icon className="h-4 w-4" />
         </div>
       </div>
-      <div className="mt-3 flex items-baseline gap-1.5">
+      <div className="mt-4 flex flex-wrap items-baseline gap-1.5">
         <span className="font-display text-2xl sm:text-3xl font-bold tracking-tight tabular-nums text-[var(--text)]">
           {value}
         </span>

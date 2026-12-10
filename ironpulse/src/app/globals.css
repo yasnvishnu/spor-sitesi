@@ -19,16 +19,16 @@
   }
 
   html.dark {
-    --bg: #090b0e;
-    --surface: #111419;
-    --surface-2: #171c23;
-    --border: #232a35;
-    --text: #f3f5f8;
-    --muted: #8a94a6;
-    --accent: #b8ff3c;
-    --accent-hover: #c9ff66;
-    --accent-fg: #090b0e;
-    --accent-soft: rgba(184, 255, 60, 0.13);
+    --bg: #09090b;
+    --surface: #141417;
+    --surface-2: #1d1d21;
+    --border: #2b2b30;
+    --text: #fafafa;
+    --muted: #a1a1aa;
+    --accent: #a3e635;
+    --accent-hover: #bef264;
+    --accent-fg: #09090b;
+    --accent-soft: rgba(163, 230, 53, 0.13);
     --success: #34d399;
     --warning: #fbbf24;
     --danger: #f87171;
@@ -86,21 +86,47 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(184, 255, 60, 0.45);
+  background: rgba(163, 230, 53, 0.45);
 }
 
 @keyframes pulse-ring {
   0% {
-    box-shadow: 0 0 0 0 rgba(184, 255, 60, 0.45);
+    box-shadow: 0 0 0 0 rgba(163, 230, 53, 0.45);
   }
   70% {
-    box-shadow: 0 0 0 8px rgba(184, 255, 60, 0);
+    box-shadow: 0 0 0 8px rgba(163, 230, 53, 0);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(184, 255, 60, 0);
+    box-shadow: 0 0 0 0 rgba(163, 230, 53, 0);
   }
 }
 
 .animate-lime-pulse {
   animation: pulse-ring 2s infinite;
+}
+
+/* Premium visual system — shared by every existing screen. */
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+body { min-width: 320px; }
+.ip-sidebar { background: color-mix(in srgb, var(--surface) 88%, var(--bg)); }
+.ip-desktop-header { background: var(--surface); }
+.ip-nav-link[aria-current="page"] { box-shadow: inset 3px 0 0 var(--accent); }
+.ip-card, .ip-stat { box-shadow: 0 4px 20px -14px rgba(0,0,0,.28); }
+.ip-stat { min-width: 0; }
+.ip-hero { background: radial-gradient(ellipse at 100% 0%, var(--accent-soft), transparent 65%), var(--surface); }
+.ip-auth-brand { background: radial-gradient(ellipse at 15% 0%, var(--accent-soft), transparent 55%), var(--surface); }
+.ip-mobile-nav { box-shadow: 0 -8px 30px -18px rgba(0,0,0,.4); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (hover: hover) {
+  .ip-stat:hover { transform: translateY(-2px); }
+}
+@media (max-width: 640px) {
+  .ip-stat { padding: 12px; }
+  .ip-stat .font-display { overflow-wrap: anywhere; }
+  .ip-auth-brand > div:first-child { flex-wrap: wrap; gap: 12px; }
+  input:not([type="checkbox"]):not([type="radio"]), textarea, select { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }

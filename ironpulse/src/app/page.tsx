@@ -192,7 +192,7 @@ export default function DashboardPage() {
     <AppShell>
       <div className="space-y-6">
         {/* Top Greeting & Quick Actions */}
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="ip-hero flex flex-col md:flex-row md:items-center justify-between gap-5 rounded-2xl border p-5 sm:p-8">
           <div>
             <div className="flex items-center gap-2">
               <span className="text-xs font-semibold uppercase tracking-widest text-[var(--accent)]">
@@ -200,9 +200,10 @@ export default function DashboardPage() {
                 {formatDateTR(today, { day: "numeric", month: "long" })}
               </span>
             </div>
-            <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight mt-0.5">
+            <h1 className="font-display text-3xl sm:text-4xl font-bold tracking-tight mt-2">
               Merhaba, {vault.profile.fullName || user?.fullName || "Sporcu"}
             </h1>
+            <p className="mt-2 text-sm text-[var(--muted)]">Bugünkü performansın, hedeflerin ve gelişimin tek yerde.</p>
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5">
@@ -231,7 +232,7 @@ export default function DashboardPage() {
         </div>
 
         {/* KPI Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 xl:grid-cols-4 gap-3 sm:gap-4">
           <StatCard
             label="Güncel Kilo"
             value={
