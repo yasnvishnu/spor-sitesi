@@ -159,10 +159,11 @@ export default function PRTrackerPage() {
 
   return (
     <AppShell>
-      <div className="space-y-6">
+      <div className="ip-v2-page ip-v2-prs space-y-6">
         {/* Header */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div className="ip-v2-heading flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div>
+            <div className="ip-v2-kicker"><span>07</span>PERFORMANS / REKORLAR</div>
             <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight">
               PR Tracker — Kişisel Rekorlar
             </h1>

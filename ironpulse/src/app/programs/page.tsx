@@ -193,10 +193,11 @@ export default function ProgramsPage() {
 
   return (
     <AppShell>
-      <div className="space-y-6">
+      <div className="ip-v2-page ip-v2-programs space-y-6">
         {/* Header */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div className="ip-v2-heading flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
+            <div className="ip-v2-kicker"><span>03</span>PLANLAMA / PROGRAM</div>
             <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight">
               Antrenman Programları
             </h1>

@@ -190,10 +190,11 @@ export default function DashboardPage() {
 
   return (
     <AppShell>
-      <div className="space-y-6">
+      <div className="ip-v2-page ip-v2-dashboard space-y-6">
         {/* Top Greeting & Quick Actions */}
-        <div className="ip-hero flex flex-col md:flex-row md:items-center justify-between gap-5 rounded-2xl border p-5 sm:p-8">
+        <div className="ip-hero ip-v2-heading flex flex-col md:flex-row md:items-center justify-between gap-5 rounded-2xl border p-5 sm:p-8">
           <div>
+            <div className="ip-v2-kicker"><span>01</span>GENEL BAKIŞ / KONTROL PANELİ</div>
             <div className="flex items-center gap-2">
               <span className="text-xs font-semibold uppercase tracking-widest text-[var(--accent)]">
                 {WEEKDAYS_TR[currentWeekday]} •{" "}

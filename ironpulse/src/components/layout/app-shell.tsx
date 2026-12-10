@@ -432,7 +432,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         ) : null}
 
         {/* Page Container */}
-        <main className="flex-1 px-4 sm:px-6 lg:px-8 py-6 pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-10">
+        <main className="ip-v2-main min-w-0 flex-1 px-4 sm:px-6 lg:px-8 py-6 pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-10">
           <div className="mx-auto max-w-7xl">{children}</div>
         </main>
       </div>

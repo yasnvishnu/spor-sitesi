@@ -306,9 +306,10 @@ export default function WeightPage() {
 
   return (
     <AppShell>
-      <div className="space-y-6">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div className="ip-v2-page ip-v2-weight space-y-6">
+        <div className="ip-v2-heading flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
+            <div className="ip-v2-kicker"><span>05</span>GELİŞİM / VÜCUT</div>
             <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight">
               Kilo & Vücut Ölçümü Takibi
             </h1>

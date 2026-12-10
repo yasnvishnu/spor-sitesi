@@ -145,9 +145,10 @@ export default function GoalsPage() {
 
   return (
     <AppShell>
-      <div className="space-y-6">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div className="ip-v2-page ip-v2-goals space-y-6">
+        <div className="ip-v2-heading flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div>
+            <div className="ip-v2-kicker"><span>08</span>GELİŞİM / HEDEFLER</div>
             <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight">
               Hedefler
             </h1>

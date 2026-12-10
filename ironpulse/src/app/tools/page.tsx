@@ -236,9 +236,10 @@ export default function ToolsPage() {
 
   return (
     <AppShell>
-      <div className="space-y-6">
-        <div>
-          <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight">
+      <div className="ip-v2-page ip-v2-tools space-y-6">
+        <div className="ip-v2-heading ">
+          <div className="ip-v2-kicker"><span>09</span>ARAÇLAR / HESAPLAMA</div>
+            <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight">
             Ek Araçlar & Hesaplayıcılar
           </h1>
           <p className="text-sm text-[var(--muted)] mt-1">

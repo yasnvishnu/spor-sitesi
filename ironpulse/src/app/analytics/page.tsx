@@ -228,10 +228,11 @@ export default function AnalyticsPage() {
 
   return (
     <AppShell>
-      <div className="space-y-6">
+      <div className="ip-v2-page ip-v2-analytics space-y-6">
         {/* Header & Period Filter */}
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="ip-v2-heading flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
+            <div className="ip-v2-kicker"><span>06</span>PERFORMANS / ANALİZ</div>
             <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight">
               Gelişim Analizi
             </h1>

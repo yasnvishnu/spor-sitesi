@@ -79,7 +79,7 @@ export default function AuthPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[var(--bg)] text-[var(--text)] flex flex-col lg:flex-row">
+    <div className="ip-v2-auth min-h-screen bg-[var(--bg)] text-[var(--text)] flex flex-col lg:flex-row">
       {/* Left Brand Showcase */}
       <div className="ip-auth-brand relative flex-1 flex flex-col justify-between p-6 sm:p-10 lg:p-14 border-b lg:border-b-0 lg:border-r border-[var(--border)] ">
         <div className="flex items-center justify-between">
@@ -154,7 +154,7 @@ export default function AuthPage() {
 
       {/* Right Auth Form */}
       <div className="w-full lg:w-[480px] xl:w-[540px] flex items-center justify-center p-6 sm:p-10">
-        <Card className="w-full max-w-md border-[var(--border)] bg-[var(--surface)]">
+        <Card className="ip-v2-auth-form w-full max-w-md border-[var(--border)] bg-[var(--surface)]">
           <CardHeader>
             <CardTitle className="text-xl">IronPulse’a hoş geldin</CardTitle>
             <CardDescription>

@@ -192,11 +192,12 @@ export default function ExercisesPage() {
 
   return (
     <AppShell>
-      <div className="space-y-6">
+      <div className="ip-v2-page ip-v2-exercises space-y-6">
         {/* Header */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div className="ip-v2-heading flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2">
+            <div className="ip-v2-kicker"><span>04</span>ANTRENMAN / KÜTÜPHANE</div>
+            <div className="flex flex-wrap items-center gap-2">
               <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight">
                 Hareket Kütüphanesi
               </h1>
@@ -288,6 +289,7 @@ export default function ExercisesPage() {
           </CardContent>
         </Card>
 
+        <div className="ip-v2-results" role="status"><span>{filtered.length} hareket listeleniyor</span><span>HAREKET KÜTÜPHANESİ</span></div>
         {/* Results Grid */}
         {filtered.length === 0 ? (
           <EmptyState
@@ -307,7 +309,7 @@ export default function ExercisesPage() {
               return (
                 <Card
                   key={ex.id}
-                  className="flex flex-col justify-between hover:border-[var(--accent)]/45 transition-all"
+                  className="ip-v2-exercise-card flex flex-col justify-between hover:border-[var(--accent)]/45 transition-all"
                 >
                   <CardContent className="p-5 space-y-3">
                     <div className="flex items-start justify-between gap-2">
