@@ -33,6 +33,9 @@ export const metadata: Metadata = {
   },
   description:
     "Antrenman takibi, kilo ve vücut ölçümü analizi, kişisel rekorlar (PR), program planlama ve gelişim grafikleri tek profesyonel platformda.",
+  manifest: "/manifest.webmanifest",
+  icons: { icon: "/icons/icon-192.png", apple: "/icons/apple-touch-icon.png" },
+  appleWebApp: { capable: true, title: "IronPulse", statusBarStyle: "black-translucent" },
   keywords: [
     "fitness takip",
     "antrenman programı",
