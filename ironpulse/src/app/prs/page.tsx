@@ -54,6 +54,8 @@ type ManualPrValues = {
   notes?: string | null;
 };
 
+const normalizeSearch = (value: string) => value.toLocaleLowerCase("tr-TR").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i");
+
 const BIG_FOUR = [
   { id: "bench-press", label: "Bench Press PR" },
   { id: "barbell-squat", label: "Squat PR" },
@@ -65,6 +67,12 @@ export default function PRTrackerPage() {
   const { allExercises, vault, addManualPR, deletePR } = useAppData();
 
   const [searchQuery, setSearchQuery] = useState("");
+  const [entryQuery, setEntryQuery] = useState("");
+  const [chartQuery, setChartQuery] = useState("");
+  const [muscle, setMuscle] = useState("");
+  const [sortBy, setSortBy] = useState("1rm");
+  const exerciseMap = useMemo(() => new Map(allExercises.map(ex => [ex.id, ex])), [allExercises]);
+  const muscles = useMemo(() => [...new Set(allExercises.map(ex => ex.primaryMuscle))].sort(), [allExercises]);
   const [selectedExerciseId, setSelectedExerciseId] =
     useState<string>("bench-press");
   const [newPrBanner, setNewPrBanner] = useState<{
@@ -80,18 +88,15 @@ export default function PRTrackerPage() {
   );
 
   const trackedExercises = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
+    const q = normalizeSearch(searchQuery.trim());
     return Object.values(bestMap)
-      .filter((item) =>
-        q ? item.exerciseName.toLowerCase().includes(q) : true
-      )
-      .sort((a, b) => b.best1Rm.estimated1Rm - a.best1Rm.estimated1Rm);
-  }, [bestMap, searchQuery]);
+      .filter(item => (!muscle || exerciseMap.get(item.exerciseId)?.primaryMuscle === muscle) && normalizeSearch(item.exerciseName).includes(q))
+      .sort((a, b) => sortBy === "weight" ? b.maxWeight.weightKg - a.maxWeight.weightKg : sortBy === "recent" ? Math.max(...b.history.map(p => Date.parse(p.achievedAt))) - Math.max(...a.history.map(p => Date.parse(p.achievedAt))) : sortBy === "name" ? a.exerciseName.localeCompare(b.exerciseName, "tr") : b.best1Rm.estimated1Rm - a.best1Rm.estimated1Rm);
+  }, [bestMap, searchQuery, muscle, sortBy, exerciseMap]);
 
   const activeChartExerciseId = useMemo(() => {
-    if (bestMap[selectedExerciseId]) return selectedExerciseId;
-    return trackedExercises[0]?.exerciseId ?? selectedExerciseId;
-  }, [bestMap, selectedExerciseId, trackedExercises]);
+    return selectedExerciseId;
+  }, [selectedExerciseId]);
 
   const activeHistory = useMemo(() => {
     const entry = bestMap[activeChartExerciseId];
@@ -111,6 +116,7 @@ export default function PRTrackerPage() {
     register,
     handleSubmit,
     control,
+    setValue,
     reset,
     formState: { errors, isSubmitting },
   } = useForm<ManualPrValues>({
@@ -125,6 +131,9 @@ export default function PRTrackerPage() {
     },
   });
 
+  const entryId = useWatch({ control, name: "exerciseId" });
+  const entryMatches = allExercises.filter(ex => normalizeSearch(`${ex.name} ${ex.primaryMuscle}`).includes(normalizeSearch(entryQuery.trim())));
+  const chartMatches = allExercises.filter(ex => normalizeSearch(`${ex.name} ${ex.primaryMuscle}`).includes(normalizeSearch(chartQuery.trim())));
   const liveWeight = Number(useWatch({ control, name: "weightKg" }) || 0);
   const liveReps = Number(useWatch({ control, name: "reps" }) || 1);
   const livePreview1RM = calculateEpley1RM(liveWeight, liveReps);
@@ -284,17 +293,14 @@ export default function PRTrackerPage() {
               <form onSubmit={handleSubmit(onSubmit)} className="space-y-3.5">
                 <div className="space-y-1.5">
                   <Label htmlFor="pr-ex">Hareket</Label>
-                  <select
-                    id="pr-ex"
-                    {...register("exerciseId")}
-                    className="h-10 w-full rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 text-sm text-[var(--text)]"
-                  >
-                    {allExercises.map((ex) => (
-                      <option key={ex.id} value={ex.id}>
-                        {ex.name} ({ex.primaryMuscle})
-                      </option>
-                    ))}
-                  </select>
+                  <Input id="pr-ex" placeholder="Hareket veya kas grubu ara..." value={entryQuery} onChange={e => setEntryQuery(e.target.value)} autoComplete="off" />
+                  <input type="hidden" {...register("exerciseId")} />
+                  <p className="text-xs text-[var(--muted)]">Seçili: {exerciseMap.get(entryId)?.name ?? "Hareket seçin"} · {entryMatches.length} sonuç</p>
+                  <div className="max-h-40 overflow-y-auto rounded-lg border border-[var(--border)]" aria-label="Hareket seçenekleri">
+                    {entryMatches.map(ex => <button key={ex.id} type="button" aria-pressed={entryId === ex.id} onClick={() => setValue("exerciseId", ex.id, {shouldValidate: true, shouldDirty: true})} className={`block w-full text-left px-3 py-2 text-sm ${entryId === ex.id ? "bg-[var(--accent-soft)] font-bold" : "hover:bg-[var(--surface)]"}`}>{ex.name} <span className="text-xs text-[var(--muted)]">({ex.primaryMuscle})</span></button>)}
+                    {!entryMatches.length && <p className="p-3 text-xs">Hareket bulunamadı.</p>}
+                  </div>
+                  {errors.exerciseId && <p className="text-xs text-[var(--danger)]">Hareket seçin.</p>}
                 </div>
 
                 <div className="grid grid-cols-2 gap-3">
@@ -374,18 +380,21 @@ export default function PRTrackerPage() {
                     gelişimi
                   </CardDescription>
                 </div>
+                <div className="space-y-2 w-full sm:max-w-xs">
+                <Input aria-label="Grafik hareketi ara" placeholder="Grafik hareketi ara..." value={chartQuery} onChange={e => setChartQuery(e.target.value)} />
                 <select
                   aria-label="Grafik hareketi"
                   value={activeChartExerciseId}
                   onChange={(e) => setSelectedExerciseId(e.target.value)}
                   className="h-9 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 text-xs font-medium text-[var(--text)] max-w-xs"
                 >
-                  {allExercises.map((ex) => (
+                  {allExercises.filter(ex => ex.id === activeChartExerciseId || chartMatches.includes(ex)).map((ex) => (
                     <option key={ex.id} value={ex.id}>
                       {ex.name}
                     </option>
                   ))}
                 </select>
+                </div>
               </div>
             </CardHeader>
             <CardContent className="space-y-4">
@@ -528,10 +537,15 @@ export default function PRTrackerPage() {
             </div>
           </CardHeader>
           <CardContent>
+            <div className="flex flex-wrap gap-2 mb-4">
+              <select aria-label="Kas grubu filtresi" value={muscle} onChange={e => setMuscle(e.target.value)} className="rounded-lg border border-[var(--border)] bg-[var(--bg)] p-2 text-sm"><option value="">Tüm kas grupları</option>{muscles.map(m => <option key={m} value={m}>{m}</option>)}</select>
+              <select aria-label="Rekor sıralaması" value={sortBy} onChange={e => setSortBy(e.target.value)} className="rounded-lg border border-[var(--border)] bg-[var(--bg)] p-2 text-sm"><option value="1rm">En yüksek 1RM</option><option value="weight">En yüksek ağırlık</option><option value="recent">En yeni kayıt</option><option value="name">Hareket adı</option></select>
+              <span className="self-center text-xs text-[var(--muted)]">{trackedExercises.length} sonuç</span>
+            </div>
             {trackedExercises.length === 0 ? (
               <EmptyState
                 icon={Flame}
-                title="Henüz kişisel rekor kaydı bulunmuyor"
+                title={searchQuery || muscle ? "Aramaya uygun rekor bulunamadı" : "Henüz kişisel rekor kaydı bulunmuyor"}
                 description="Bir antrenmanı tamamladığınızda veya yukarıdan manuel eklediğinizde rekorlarınız burada listelenir."
               />
             ) : (
