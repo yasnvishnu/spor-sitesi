@@ -902,6 +902,7 @@ export default function ProgramsPage() {
                                 <Input
                                   type="number"
                                   step="15"
+                                  min={15}
                                   title="Dinlenme sn"
                                   aria-label="Dinlenme saniye"
                                   value={ex.restSeconds}

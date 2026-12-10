@@ -1,10 +1,43 @@
+"use client";
+
 import * as React from "react";
 import { cn } from "@/lib/utils";
 
 const Input = React.forwardRef<
   HTMLInputElement,
   React.InputHTMLAttributes<HTMLInputElement>
->(({ className, type, ...props }, ref) => {
+>(({ className, type, value, onChange, onBlur, ...props }, ref) => {
+  // Keep the editable text separate from the numeric domain value.
+  // Uncontrolled form fields and string-valued fields retain native behavior.
+  const numeric = type === "number" && typeof value === "number";
+  const [draft, setDraft] = React.useState<string | null>(null);
+  const lastEmitted = React.useRef<number | null>(null);
+  React.useEffect(() => {
+    if (!numeric || (lastEmitted.current !== null && value !== lastEmitted.current)) {
+      setDraft(null);
+    }
+  }, [numeric, value]);
+
+  const handleChange: React.ChangeEventHandler<HTMLInputElement> = (event) => {
+    if (!numeric) {
+      onChange?.(event);
+      return;
+    }
+    const raw = event.currentTarget.value;
+    setDraft(raw);
+    const next = event.currentTarget.valueAsNumber;
+    if (raw === "" || !Number.isFinite(next)) return;
+    if (props.min !== undefined && next < Number(props.min)) return;
+    if (props.max !== undefined && next > Number(props.max)) return;
+    lastEmitted.current = next;
+    onChange?.(event);
+  };
+
+  const handleBlur: React.FocusEventHandler<HTMLInputElement> = (event) => {
+    setDraft(null);
+    lastEmitted.current = null;
+    onBlur?.(event);
+  };
   return (
     <input
       type={type}
@@ -14,6 +47,9 @@ const Input = React.forwardRef<
       )}
       ref={ref}
       {...props}
+      value={numeric && draft !== null ? draft : value}
+      onChange={handleChange}
+      onBlur={handleBlur}
     />
   );
 });
