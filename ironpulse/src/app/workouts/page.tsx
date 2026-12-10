@@ -104,6 +104,9 @@ export default function WorkoutsPage() {
     null
   );
 
+  const [finishedWorkout, setFinishedWorkout] = useState<Workout | null>(null);
+  const [savingWorkout, setSavingWorkout] = useState(false);
+
   // Best historical 1RM / Max weight per exercise for live PR indicator
   const historicalBestMap = useMemo(() => {
     const map: Record<string, { best1Rm: number; maxWeight: number }> = {};
@@ -245,7 +248,7 @@ export default function WorkoutsPage() {
   }
 
   async function handleFinishWorkout() {
-    if (!activeDraft) return;
+    if (!activeDraft || savingWorkout) return;
     if (activeDraft.exercises.length === 0) {
       toast.error("En az 1 hareket ekleyip set tamamlayın.");
       return;
@@ -259,10 +262,11 @@ export default function WorkoutsPage() {
       return;
     }
 
-    const res = await finishActiveWorkout();
-    if (res && res.newPRs.length > 0) {
-      setCelebrationPRs(res.newPRs);
-    }
+    setSavingWorkout(true);
+    try {
+      const res = await finishActiveWorkout();
+      if (res) { setFinishedWorkout(res.workout); setCelebrationPRs(res.newPRs); }
+    } finally { setSavingWorkout(false); }
   }
 
   function openWorkoutDetail(w: Workout) {
@@ -591,6 +595,9 @@ export default function WorkoutsPage() {
                       const prevPerf = getPreviousExercisePerformance(
                         ex.exerciseId
                       );
+                      const lastWorkout = [...vault.workouts].sort((a,b) => b.startedAt.localeCompare(a.startedAt)).find(w => w.exercises.some(e => e.exerciseId === ex.exerciseId && e.sets.some(s => s.completed && s.setType === "working")));
+                      const lastSets = lastWorkout?.exercises.find(e => e.exerciseId === ex.exerciseId)?.sets.filter(s => s.completed && s.setType === "working") ?? [];
+                      const canProgress = lastSets.length >= 2 && lastSets.every(s => s.weightKg > 0 && s.reps >= 12 && s.rpe !== null && s.rpe <= 8);
                       const hist = historicalBestMap[ex.exerciseId];
                       const exVolume = ex.sets
                         .filter((s) => s.completed)
@@ -680,6 +687,7 @@ export default function WorkoutsPage() {
                           </CardHeader>
 
                           <CardContent className="space-y-3">
+                            {canProgress && <div className="rounded-xl border border-[var(--border)] bg-[var(--accent-soft)] p-3 text-xs"><strong>Gelişim önerisi:</strong> Önceki normal setlerde 12+ tekrar ve RPE ≤ 8 kaydedilmiş. Hedefin 8–12 tekrar ise, formun bozulmadan mevcut en küçük ağırlık artışını deneyebilirsin. Otomatik ağırlık değişikliği yapılmaz.</div>}
                             {/* Sets Table */}
                             <div className="overflow-x-auto">
                               <table className="w-full text-sm">
@@ -695,6 +703,7 @@ export default function WorkoutsPage() {
                                     <th className="py-2 text-left hidden md:table-cell">
                                       1RM
                                     </th>
+                                    <th className="py-2 text-left">RPE / RIR</th>
                                     <th className="py-2 text-center w-24">
                                       Durum
                                     </th>
@@ -801,6 +810,12 @@ export default function WorkoutsPage() {
                                               <Badge variant="lime">PR!</Badge>
                                             ) : null}
                                           </div>
+                                        </td>
+                                        <td className="py-2.5 pr-2">
+                                          <select aria-label="Set zorluğu RPE ve RIR" value={s.rpe ?? ""} onChange={e => updateSetField(ex.id, s.id, {rpe: e.target.value === "" ? null : Number(e.target.value)})} className="h-8 rounded-md border border-[var(--border)] bg-[var(--bg)] text-xs">
+                                            <option value="">—</option>
+                                            {[6,7,8,9,10].map(r => <option key={r} value={r}>{r} / {10-r}</option>)}
+                                          </select>
                                         </td>
                                         <td className="py-2.5 text-center">
                                           <button
@@ -1222,20 +1237,23 @@ export default function WorkoutsPage() {
 
         {/* PR Celebration Modal */}
         <Dialog
-          open={Boolean(celebrationPRs && celebrationPRs.length > 0)}
-          onOpenChange={(o) => !o && setCelebrationPRs(null)}
+          open={Boolean(finishedWorkout)}
+          onOpenChange={(o) => { if (!o) { setCelebrationPRs(null); setFinishedWorkout(null); } }}
         >
           <DialogContent className="max-w-md border-[var(--accent)]/50">
             <DialogHeader>
               <DialogTitle className="flex items-center gap-2 text-xl">
                 <Trophy className="h-6 w-6 text-[var(--accent)]" />
-                Yeni Kişisel Rekor!
+                Antrenman Özeti
               </DialogTitle>
               <DialogDescription>
-                Bu antrenmanda önceki en iyi performanslarını geçtin.
+                Tamamlanan antrenmanın performans özeti.
               </DialogDescription>
             </DialogHeader>
             <div className="space-y-2.5">
+              {finishedWorkout && <div className="grid grid-cols-2 gap-2 text-sm">
+                {[["Süre", formatTimerMMSS(finishedWorkout.durationSeconds)], ["Set", finishedWorkout.totalSets], ["Tekrar", finishedWorkout.totalReps], ["Hacim", `${formatNum(finishedWorkout.totalVolumeKg)} kg`], ["Yeni PR", celebrationPRs?.length ?? 0]].map(([label,value]) => <div key={label} className="rounded-xl border border-[var(--border)] p-3"><p className="text-xs text-[var(--muted)]">{label}</p><strong>{value}</strong></div>)}
+              </div>}
               {celebrationPRs?.map((pr) => (
                 <div
                   key={pr.id}
@@ -1254,7 +1272,7 @@ export default function WorkoutsPage() {
               ))}
               <Button
                 className="w-full mt-2"
-                onClick={() => setCelebrationPRs(null)}
+                onClick={() => { setCelebrationPRs(null); setFinishedWorkout(null); }}
               >
                 Harika! Devam Et
               </Button>
