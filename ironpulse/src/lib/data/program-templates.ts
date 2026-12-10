@@ -43,7 +43,7 @@ export const PROGRAM_TEMPLATES: ProgramTemplate[] = [
         exercises: [
           { exerciseId: "bench-press", exerciseName: "Barbell Bench Press", targetSets: 4, targetReps: "6-8", restSeconds: 150, notes: "Son sette 1-2 tekrar rezerv (RIR)" },
           { exerciseId: "incline-dumbbell-press", exerciseName: "Incline Dumbbell Press", targetSets: 3, targetReps: "8-10", restSeconds: 120 },
-          { exerciseId: "seated-dumbbell-shoulder-press", exerciseName: "Seated Dumbbell Shoulder Press", targetSets: 3, targetReps: "8-12", restSeconds: 120 },
+          { exerciseId: "dumbbell-shoulder-press", exerciseName: "Seated Dumbbell Shoulder Press", targetSets: 3, targetReps: "8-12", restSeconds: 120 },
           { exerciseId: "lateral-raise", exerciseName: "Dumbbell Lateral Raise", targetSets: 4, targetReps: "12-15", restSeconds: 60 },
           { exerciseId: "triceps-pushdown", exerciseName: "Cable Triceps Rope Pushdown", targetSets: 3, targetReps: "10-14", restSeconds: 75 },
         ],
@@ -284,6 +284,2318 @@ export const PROGRAM_TEMPLATES: ProgramTemplate[] = [
         ],
       },
     ],
+  },
+  {
+    "id": "home-start",
+    "name": "Evde Başlangıç (2 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 2,
+    "level": "Başlangıç",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "bodyweight-squat",
+            "exerciseName": "Bodyweight Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "incline-push-up",
+            "exerciseName": "Incline Push-Up",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "reverse-snow-angel",
+            "exerciseName": "Reverse Snow Angel",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "glute-bridge",
+            "exerciseName": "Glute Bridge",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dead-bug",
+            "exerciseName": "Dead Bug",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 3,
+        "exercises": [
+          {
+            "exerciseId": "split-squat",
+            "exerciseName": "Split Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "knee-push-up",
+            "exerciseName": "Knee Push-Up",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "prone-y-raise",
+            "exerciseName": "Prone Y Raise",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "single-leg-glute-bridge",
+            "exerciseName": "Single Leg Glute Bridge",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bird-dog",
+            "exerciseName": "Bird Dog",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "home-full",
+    "name": "Evde Full Body (3 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 3,
+    "level": "Başlangıç",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "bodyweight-squat",
+            "exerciseName": "Bodyweight Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "incline-push-up",
+            "exerciseName": "Incline Push-Up",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "reverse-snow-angel",
+            "exerciseName": "Reverse Snow Angel",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "glute-bridge",
+            "exerciseName": "Glute Bridge",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dead-bug",
+            "exerciseName": "Dead Bug",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 2,
+        "exercises": [
+          {
+            "exerciseId": "split-squat",
+            "exerciseName": "Split Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "knee-push-up",
+            "exerciseName": "Knee Push-Up",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "prone-y-raise",
+            "exerciseName": "Prone Y Raise",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "single-leg-glute-bridge",
+            "exerciseName": "Single Leg Glute Bridge",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bird-dog",
+            "exerciseName": "Bird Dog",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "bodyweight-lunge",
+            "exerciseName": "Walking / Reverse Lunge",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "push-up",
+            "exerciseName": "Push-Up (Şınav)",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "reverse-snow-angel",
+            "exerciseName": "Reverse Snow Angel",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-bodyweight-calf-raise",
+            "exerciseName": "Standing Bodyweight Calf Raise",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "side-plank",
+            "exerciseName": "Side Plank",
+            "targetSets": 2,
+            "targetReps": "20-40sn",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "home-progress",
+    "name": "Evde İlerleme (3 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 3,
+    "level": "Orta",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "bodyweight-lunge",
+            "exerciseName": "Walking / Reverse Lunge",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "push-up",
+            "exerciseName": "Push-Up (Şınav)",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "reverse-snow-angel",
+            "exerciseName": "Reverse Snow Angel",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-bodyweight-calf-raise",
+            "exerciseName": "Standing Bodyweight Calf Raise",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "side-plank",
+            "exerciseName": "Side Plank",
+            "targetSets": 3,
+            "targetReps": "20-40sn",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 2,
+        "exercises": [
+          {
+            "exerciseId": "split-squat",
+            "exerciseName": "Split Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "knee-push-up",
+            "exerciseName": "Knee Push-Up",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "prone-y-raise",
+            "exerciseName": "Prone Y Raise",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "single-leg-glute-bridge",
+            "exerciseName": "Single Leg Glute Bridge",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bird-dog",
+            "exerciseName": "Bird Dog",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "bodyweight-lunge",
+            "exerciseName": "Walking / Reverse Lunge",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "push-up",
+            "exerciseName": "Push-Up (Şınav)",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "reverse-snow-angel",
+            "exerciseName": "Reverse Snow Angel",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-bodyweight-calf-raise",
+            "exerciseName": "Standing Bodyweight Calf Raise",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "side-plank",
+            "exerciseName": "Side Plank",
+            "targetSets": 3,
+            "targetReps": "20-40sn",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "home-ul",
+    "name": "Evde Upper / Lower (4 Gün)",
+    "splitType": "Upper/Lower",
+    "daysPerWeek": 4,
+    "level": "Orta",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Üst vücut",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "push-up",
+            "exerciseName": "Push-Up (Şınav)",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "pike-push-up",
+            "exerciseName": "Pike Push-Up",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "reverse-snow-angel",
+            "exerciseName": "Reverse Snow Angel",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "prone-y-raise",
+            "exerciseName": "Prone Y Raise",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Alt vücut",
+        "weekday": 1,
+        "exercises": [
+          {
+            "exerciseId": "bodyweight-squat",
+            "exerciseName": "Bodyweight Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "glute-bridge",
+            "exerciseName": "Glute Bridge",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-bodyweight-calf-raise",
+            "exerciseName": "Standing Bodyweight Calf Raise",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dead-bug",
+            "exerciseName": "Dead Bug",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Üst vücut",
+        "weekday": 3,
+        "exercises": [
+          {
+            "exerciseId": "incline-push-up",
+            "exerciseName": "Incline Push-Up",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "diamond-push-up",
+            "exerciseName": "Diamond Push-Up",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "prone-y-raise",
+            "exerciseName": "Prone Y Raise",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "reverse-snow-angel",
+            "exerciseName": "Reverse Snow Angel",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 4",
+        "focus": "Alt vücut",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "split-squat",
+            "exerciseName": "Split Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "single-leg-glute-bridge",
+            "exerciseName": "Single Leg Glute Bridge",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "wall-sit",
+            "exerciseName": "Wall Sit",
+            "targetSets": 3,
+            "targetReps": "20-40sn",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bird-dog",
+            "exerciseName": "Bird Dog",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "home-active",
+    "name": "Evde Kondisyon (2 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 2,
+    "level": "Başlangıç",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "march-in-place",
+            "exerciseName": "March in Place",
+            "targetSets": 2,
+            "targetReps": "20-40sn",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bodyweight-squat",
+            "exerciseName": "Bodyweight Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "incline-push-up",
+            "exerciseName": "Incline Push-Up",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bird-dog",
+            "exerciseName": "Bird Dog",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 3,
+        "exercises": [
+          {
+            "exerciseId": "march-in-place",
+            "exerciseName": "March in Place",
+            "targetSets": 2,
+            "targetReps": "20-40sn",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "step-up",
+            "exerciseName": "Step Up",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "glute-bridge",
+            "exerciseName": "Glute Bridge",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dead-bug",
+            "exerciseName": "Dead Bug",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db-two",
+    "name": "Dambıl Full Body (2 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 2,
+    "level": "Başlangıç",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "goblet-squat",
+            "exerciseName": "Dumbbell Goblet Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-floor-press",
+            "exerciseName": "Dumbbell Floor Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "single-arm-dumbbell-row",
+            "exerciseName": "Single-Arm Dumbbell Row",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-romanian-deadlift",
+            "exerciseName": "Dumbbell Romanian Deadlift",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dead-bug",
+            "exerciseName": "Dead Bug",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 3,
+        "exercises": [
+          {
+            "exerciseId": "dumbbell-split-squat",
+            "exerciseName": "Dumbbell Split Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "chest-supported-dumbbell-row",
+            "exerciseName": "Chest Supported Dumbbell Row",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-calf-raise",
+            "exerciseName": "Dumbbell Calf Raise",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "reverse-crunch",
+            "exerciseName": "Reverse Crunch",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db-three",
+    "name": "Dambıl Full Body (3 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 3,
+    "level": "Orta",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "goblet-squat",
+            "exerciseName": "Dumbbell Goblet Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-floor-press",
+            "exerciseName": "Dumbbell Floor Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "single-arm-dumbbell-row",
+            "exerciseName": "Single-Arm Dumbbell Row",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-romanian-deadlift",
+            "exerciseName": "Dumbbell Romanian Deadlift",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dead-bug",
+            "exerciseName": "Dead Bug",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 2,
+        "exercises": [
+          {
+            "exerciseId": "dumbbell-split-squat",
+            "exerciseName": "Dumbbell Split Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "chest-supported-dumbbell-row",
+            "exerciseName": "Chest Supported Dumbbell Row",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-calf-raise",
+            "exerciseName": "Dumbbell Calf Raise",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "reverse-crunch",
+            "exerciseName": "Reverse Crunch",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "goblet-squat",
+            "exerciseName": "Dumbbell Goblet Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-floor-press",
+            "exerciseName": "Dumbbell Floor Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "single-arm-dumbbell-row",
+            "exerciseName": "Single-Arm Dumbbell Row",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-romanian-deadlift",
+            "exerciseName": "Dumbbell Romanian Deadlift",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dead-bug",
+            "exerciseName": "Dead Bug",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gym-start",
+    "name": "Salon Başlangıç (2 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 2,
+    "level": "Başlangıç",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "barbell-row",
+            "exerciseName": "Barbell Bent-Over Row",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lateral-raise",
+            "exerciseName": "Dumbbell Lateral Raise",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "plank",
+            "exerciseName": "Forearm Plank",
+            "targetSets": 2,
+            "targetReps": "20-40sn",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 3,
+        "exercises": [
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-press",
+            "exerciseName": "45° Leg Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "cable-crunch",
+            "exerciseName": "Kneeling Cable Crunch",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gym-three",
+    "name": "Salon Temel Kuvvet (3 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 3,
+    "level": "Orta",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "barbell-row",
+            "exerciseName": "Barbell Bent-Over Row",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lateral-raise",
+            "exerciseName": "Dumbbell Lateral Raise",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "plank",
+            "exerciseName": "Forearm Plank",
+            "targetSets": 3,
+            "targetReps": "20-40sn",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 2,
+        "exercises": [
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-press",
+            "exerciseName": "45° Leg Press",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "cable-crunch",
+            "exerciseName": "Kneeling Cable Crunch",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "barbell-row",
+            "exerciseName": "Barbell Bent-Over Row",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lateral-raise",
+            "exerciseName": "Dumbbell Lateral Raise",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "plank",
+            "exerciseName": "Forearm Plank",
+            "targetSets": 3,
+            "targetReps": "20-40sn",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ul-start",
+    "name": "Upper / Lower Başlangıç (4 Gün)",
+    "splitType": "Upper/Lower",
+    "daysPerWeek": 4,
+    "level": "Başlangıç",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Üst vücut",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "seated-cable-row",
+            "exerciseName": "Seated Cable Row",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "hammer-curl",
+            "exerciseName": "Dumbbell Hammer Curl",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Alt vücut",
+        "weekday": 1,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-extension",
+            "exerciseName": "Leg Extension Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lying-leg-curl",
+            "exerciseName": "Leg Curl Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-calf-raise",
+            "exerciseName": "Calf Raise Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Üst vücut",
+        "weekday": 3,
+        "exercises": [
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "seated-cable-row",
+            "exerciseName": "Seated Cable Row",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "hammer-curl",
+            "exerciseName": "Dumbbell Hammer Curl",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 4",
+        "focus": "Alt vücut",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-extension",
+            "exerciseName": "Leg Extension Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lying-leg-curl",
+            "exerciseName": "Leg Curl Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-calf-raise",
+            "exerciseName": "Calf Raise Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ul-strength",
+    "name": "Upper / Lower Kuvvet (4 Gün)",
+    "splitType": "Upper/Lower",
+    "daysPerWeek": 4,
+    "level": "Orta",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Üst vücut",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "seated-cable-row",
+            "exerciseName": "Seated Cable Row",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "hammer-curl",
+            "exerciseName": "Dumbbell Hammer Curl",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Alt vücut",
+        "weekday": 1,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-extension",
+            "exerciseName": "Leg Extension Machine",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lying-leg-curl",
+            "exerciseName": "Leg Curl Machine",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-calf-raise",
+            "exerciseName": "Calf Raise Machine",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Üst vücut",
+        "weekday": 3,
+        "exercises": [
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "seated-cable-row",
+            "exerciseName": "Seated Cable Row",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "hammer-curl",
+            "exerciseName": "Dumbbell Hammer Curl",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 4",
+        "focus": "Alt vücut",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-extension",
+            "exerciseName": "Leg Extension Machine",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lying-leg-curl",
+            "exerciseName": "Leg Curl Machine",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-calf-raise",
+            "exerciseName": "Calf Raise Machine",
+            "targetSets": 3,
+            "targetReps": "5-8",
+            "restSeconds": 120,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ppl-three",
+    "name": "Push Pull Legs (3 Gün)",
+    "splitType": "Push/Pull/Legs",
+    "daysPerWeek": 3,
+    "level": "Orta",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "incline-dumbbell-press",
+            "exerciseName": "Incline Dumbbell Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lateral-raise",
+            "exerciseName": "Dumbbell Lateral Raise",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "triceps-pushdown",
+            "exerciseName": "Cable Triceps Rope Pushdown",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 2,
+        "exercises": [
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "barbell-row",
+            "exerciseName": "Barbell Bent-Over Row",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "face-pull",
+            "exerciseName": "Cable Face Pull",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "hammer-curl",
+            "exerciseName": "Dumbbell Hammer Curl",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-extension",
+            "exerciseName": "Leg Extension Machine",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lying-leg-curl",
+            "exerciseName": "Leg Curl Machine",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-calf-raise",
+            "exerciseName": "Calf Raise Machine",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ppl-five",
+    "name": "PPL + Upper Lower (5 Gün)",
+    "splitType": "Push/Pull/Legs",
+    "daysPerWeek": 5,
+    "level": "Orta",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "incline-dumbbell-press",
+            "exerciseName": "Incline Dumbbell Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lateral-raise",
+            "exerciseName": "Dumbbell Lateral Raise",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "triceps-pushdown",
+            "exerciseName": "Cable Triceps Rope Pushdown",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 1,
+        "exercises": [
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "barbell-row",
+            "exerciseName": "Barbell Bent-Over Row",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "face-pull",
+            "exerciseName": "Cable Face Pull",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "hammer-curl",
+            "exerciseName": "Dumbbell Hammer Curl",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 2,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-extension",
+            "exerciseName": "Leg Extension Machine",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lying-leg-curl",
+            "exerciseName": "Leg Curl Machine",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-calf-raise",
+            "exerciseName": "Calf Raise Machine",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 4",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "seated-cable-row",
+            "exerciseName": "Seated Cable Row",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "hammer-curl",
+            "exerciseName": "Dumbbell Hammer Curl",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 5",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 5,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-extension",
+            "exerciseName": "Leg Extension Machine",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lying-leg-curl",
+            "exerciseName": "Leg Curl Machine",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-calf-raise",
+            "exerciseName": "Calf Raise Machine",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gym-machine",
+    "name": "Makine Odaklı Full Body (3 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 3,
+    "level": "Başlangıç",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "chest-press-machine",
+            "exerciseName": "Chest Press Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-press",
+            "exerciseName": "45° Leg Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "seated-row-machine",
+            "exerciseName": "Seated Row Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-extension",
+            "exerciseName": "Leg Extension Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 2,
+        "exercises": [
+          {
+            "exerciseId": "shoulder-press-machine",
+            "exerciseName": "Shoulder Press Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lying-leg-curl",
+            "exerciseName": "Leg Curl Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "standing-calf-raise",
+            "exerciseName": "Calf Raise Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "chest-press-machine",
+            "exerciseName": "Chest Press Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-press",
+            "exerciseName": "45° Leg Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "reverse-pec-deck",
+            "exerciseName": "Reverse Pec Deck Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "preacher-curl-machine",
+            "exerciseName": "Preacher Curl Machine",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gym-hyper",
+    "name": "Full Body Hipertrofi (3 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 3,
+    "level": "Orta",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "barbell-row",
+            "exerciseName": "Barbell Bent-Over Row",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lateral-raise",
+            "exerciseName": "Dumbbell Lateral Raise",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "plank",
+            "exerciseName": "Forearm Plank",
+            "targetSets": 3,
+            "targetReps": "20-40sn",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 2,
+        "exercises": [
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-press",
+            "exerciseName": "45° Leg Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "cable-crunch",
+            "exerciseName": "Kneeling Cable Crunch",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 3",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 4,
+        "exercises": [
+          {
+            "exerciseId": "goblet-squat",
+            "exerciseName": "Dumbbell Goblet Squat",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-floor-press",
+            "exerciseName": "Dumbbell Floor Press",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "single-arm-dumbbell-row",
+            "exerciseName": "Single-Arm Dumbbell Row",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-romanian-deadlift",
+            "exerciseName": "Dumbbell Romanian Deadlift",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dead-bug",
+            "exerciseName": "Dead Bug",
+            "targetSets": 3,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gym-maintain",
+    "name": "Salon Koruma (2 Gün)",
+    "splitType": "Full Body",
+    "daysPerWeek": 2,
+    "level": "Orta",
+    "description": "Kontrollü teknik ve kademeli ilerleme odaklı program. Tekrar aralığının üst sınırına rahat ulaştığınızda zorluğu küçük adımlarla artırın.",
+    "days": [
+      {
+        "name": "Antrenman 1",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 0,
+        "exercises": [
+          {
+            "exerciseId": "barbell-squat",
+            "exerciseName": "Barbell Back Squat",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "bench-press",
+            "exerciseName": "Barbell Bench Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "barbell-row",
+            "exerciseName": "Barbell Bent-Over Row",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lateral-raise",
+            "exerciseName": "Dumbbell Lateral Raise",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "plank",
+            "exerciseName": "Forearm Plank",
+            "targetSets": 2,
+            "targetReps": "20-40sn",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      },
+      {
+        "name": "Antrenman 2",
+        "focus": "Genel kuvvet ve hareket kontrolü",
+        "weekday": 3,
+        "exercises": [
+          {
+            "exerciseId": "romanian-deadlift",
+            "exerciseName": "Romanian Deadlift (RDL)",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "dumbbell-shoulder-press",
+            "exerciseName": "Seated Dumbbell Shoulder Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "lat-pulldown",
+            "exerciseName": "Lat Pulldown",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "leg-press",
+            "exerciseName": "45° Leg Press",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          },
+          {
+            "exerciseId": "cable-crunch",
+            "exerciseName": "Kneeling Cable Crunch",
+            "targetSets": 2,
+            "targetReps": "8-12",
+            "restSeconds": 90,
+            "notes": "Ağrısız formu koruyun; 2-3 tekrar rezerv bırakın."
+          }
+        ]
+      }
+    ]
   },
 ];
 

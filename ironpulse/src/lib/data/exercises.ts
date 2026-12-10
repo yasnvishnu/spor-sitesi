@@ -849,4 +849,964 @@ export const BUILTIN_EXERCISES: Exercise[] = [
     ],
     isCustom: false,
   },
+  {
+    "id": "bodyweight-squat",
+    "userId": null,
+    "name": "Bodyweight Squat",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Diz ve kalça ekstansiyonu ile alt vücut kuvvetini geliştirir.",
+    "instructions": [
+      "Ayakları dengeli basın",
+      "Dizleri ayak yönünde tutarak çömelin",
+      "Kontrollü doğrulun"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "front-squat",
+    "userId": null,
+    "name": "Front Squat",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Barbell",
+    "description": "Diz ve kalça ekstansiyonu ile alt vücut kuvvetini geliştirir.",
+    "instructions": [
+      "Ayakları dengeli basın",
+      "Dizleri ayak yönünde tutarak çömelin",
+      "Kontrollü doğrulun"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "dumbbell-squat",
+    "userId": null,
+    "name": "Dumbbell Squat",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Dumbbell",
+    "description": "Diz ve kalça ekstansiyonu ile alt vücut kuvvetini geliştirir.",
+    "instructions": [
+      "Ayakları dengeli basın",
+      "Dizleri ayak yönünde tutarak çömelin",
+      "Kontrollü doğrulun"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "hack-squat",
+    "userId": null,
+    "name": "Hack Squat",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Machine",
+    "description": "Diz ve kalça ekstansiyonu ile alt vücut kuvvetini geliştirir.",
+    "instructions": [
+      "Ayakları dengeli basın",
+      "Dizleri ayak yönünde tutarak çömelin",
+      "Kontrollü doğrulun"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "split-squat",
+    "userId": null,
+    "name": "Split Squat",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Tek taraflı bacak kuvveti ve dengeyi geliştirir.",
+    "instructions": [
+      "Bir ayağı öne alın",
+      "Gövdeyi dengede tutarak iki dizi bükün",
+      "Ön ayağı zemine iterek yükselin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "barbell-split-squat",
+    "userId": null,
+    "name": "Barbell Split Squat",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Barbell",
+    "description": "Tek taraflı bacak kuvveti ve dengeyi geliştirir.",
+    "instructions": [
+      "Bir ayağı öne alın",
+      "Gövdeyi dengede tutarak iki dizi bükün",
+      "Ön ayağı zemine iterek yükselin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "dumbbell-split-squat",
+    "userId": null,
+    "name": "Dumbbell Split Squat",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Dumbbell",
+    "description": "Tek taraflı bacak kuvveti ve dengeyi geliştirir.",
+    "instructions": [
+      "Bir ayağı öne alın",
+      "Gövdeyi dengede tutarak iki dizi bükün",
+      "Ön ayağı zemine iterek yükselin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "good-morning",
+    "userId": null,
+    "name": "Good Morning",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Kalça ve arka bacak kaslarını çalıştırır.",
+    "instructions": [
+      "Dizleri hafif bükün",
+      "Kalçayı geriye gönderirken sırtı nötr tutun",
+      "Kalçayı öne getirerek doğrulun"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "barbell-good-morning",
+    "userId": null,
+    "name": "Barbell Good Morning",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Barbell",
+    "description": "Kalça ve arka bacak kaslarını çalıştırır.",
+    "instructions": [
+      "Dizleri hafif bükün",
+      "Kalçayı geriye gönderirken sırtı nötr tutun",
+      "Kalçayı öne getirerek doğrulun"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "dumbbell-romanian-deadlift",
+    "userId": null,
+    "name": "Dumbbell Romanian Deadlift",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Dumbbell",
+    "description": "Kalça ve arka bacak kaslarını çalıştırır.",
+    "instructions": [
+      "Dizleri hafif bükün",
+      "Kalçayı geriye gönderirken sırtı nötr tutun",
+      "Kalçayı öne getirerek doğrulun"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "cable-pull-through",
+    "userId": null,
+    "name": "Cable Pull Through",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Cable",
+    "description": "Kalça ve arka bacak kaslarını çalıştırır.",
+    "instructions": [
+      "Dizleri hafif bükün",
+      "Kalçayı geriye gönderirken sırtı nötr tutun",
+      "Kalçayı öne getirerek doğrulun"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "glute-bridge",
+    "userId": null,
+    "name": "Glute Bridge",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Kalça ekstansiyonunu geliştirir.",
+    "instructions": [
+      "Sırtüstü yatıp dizleri bükün",
+      "Belinizi aşırı çukurlaştırmadan kalçayı kaldırın",
+      "Kontrollü indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "dumbbell-glute-bridge",
+    "userId": null,
+    "name": "Dumbbell Glute Bridge",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Dumbbell",
+    "description": "Kalça ekstansiyonunu geliştirir.",
+    "instructions": [
+      "Sırtüstü yatıp dizleri bükün",
+      "Belinizi aşırı çukurlaştırmadan kalçayı kaldırın",
+      "Kontrollü indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "barbell-glute-bridge",
+    "userId": null,
+    "name": "Barbell Glute Bridge",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Barbell",
+    "description": "Kalça ekstansiyonunu geliştirir.",
+    "instructions": [
+      "Sırtüstü yatıp dizleri bükün",
+      "Belinizi aşırı çukurlaştırmadan kalçayı kaldırın",
+      "Kontrollü indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "standing-bodyweight-calf-raise",
+    "userId": null,
+    "name": "Standing Bodyweight Calf Raise",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Bodyweight",
+    "description": "Baldır kaslarını çalıştırır.",
+    "instructions": [
+      "Ayak ön kısmına kontrollü yükselin",
+      "Üstte kısa süre bekleyin",
+      "Topukları yavaşça indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "dumbbell-calf-raise",
+    "userId": null,
+    "name": "Dumbbell Calf Raise",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Dumbbell",
+    "description": "Baldır kaslarını çalıştırır.",
+    "instructions": [
+      "Ayak ön kısmına kontrollü yükselin",
+      "Üstte kısa süre bekleyin",
+      "Topukları yavaşça indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "seated-calf-raise",
+    "userId": null,
+    "name": "Seated Calf Raise",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Machine",
+    "description": "Baldır kaslarını çalıştırır.",
+    "instructions": [
+      "Ayak ön kısmına kontrollü yükselin",
+      "Üstte kısa süre bekleyin",
+      "Topukları yavaşça indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "dumbbell-floor-press",
+    "userId": null,
+    "name": "Dumbbell Floor Press",
+    "primaryMuscle": "Göğüs",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Dumbbell",
+    "description": "Göğüs ve triceps kuvvetini geliştirir.",
+    "instructions": [
+      "Omuzları sabitleyin",
+      "Dirsekleri kontrollü bükerek yükü indirin",
+      "Göğüs hizasından ileri itin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "barbell-floor-press",
+    "userId": null,
+    "name": "Barbell Floor Press",
+    "primaryMuscle": "Göğüs",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Barbell",
+    "description": "Göğüs ve triceps kuvvetini geliştirir.",
+    "instructions": [
+      "Omuzları sabitleyin",
+      "Dirsekleri kontrollü bükerek yükü indirin",
+      "Göğüs hizasından ileri itin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "incline-chest-press-machine",
+    "userId": null,
+    "name": "Incline Chest Press Machine",
+    "primaryMuscle": "Göğüs",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Machine",
+    "description": "Göğüs ve triceps kuvvetini geliştirir.",
+    "instructions": [
+      "Omuzları sabitleyin",
+      "Dirsekleri kontrollü bükerek yükü indirin",
+      "Göğüs hizasından ileri itin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "standing-cable-chest-press",
+    "userId": null,
+    "name": "Standing Cable Chest Press",
+    "primaryMuscle": "Göğüs",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Cable",
+    "description": "Göğüs ve triceps kuvvetini geliştirir.",
+    "instructions": [
+      "Omuzları sabitleyin",
+      "Dirsekleri kontrollü bükerek yükü indirin",
+      "Göğüs hizasından ileri itin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "flat-dumbbell-fly",
+    "userId": null,
+    "name": "Flat Dumbbell Fly",
+    "primaryMuscle": "Göğüs",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Dumbbell",
+    "description": "Göğüs kaslarını yatay adduksiyonla çalıştırır.",
+    "instructions": [
+      "Dirsekleri hafif bükülü tutun",
+      "Kolları ağrısız açıklıkta açın",
+      "Göğüs önünde birleştirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "low-to-high-cable-fly",
+    "userId": null,
+    "name": "Low to High Cable Fly",
+    "primaryMuscle": "Göğüs",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Cable",
+    "description": "Göğüs kaslarını yatay adduksiyonla çalıştırır.",
+    "instructions": [
+      "Dirsekleri hafif bükülü tutun",
+      "Kolları ağrısız açıklıkta açın",
+      "Göğüs önünde birleştirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "high-to-low-cable-fly",
+    "userId": null,
+    "name": "High to Low Cable Fly",
+    "primaryMuscle": "Göğüs",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Cable",
+    "description": "Göğüs kaslarını yatay adduksiyonla çalıştırır.",
+    "instructions": [
+      "Dirsekleri hafif bükülü tutun",
+      "Kolları ağrısız açıklıkta açın",
+      "Göğüs önünde birleştirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "incline-dumbbell-fly",
+    "userId": null,
+    "name": "Incline Dumbbell Fly",
+    "primaryMuscle": "Göğüs",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Dumbbell",
+    "description": "Göğüs kaslarını yatay adduksiyonla çalıştırır.",
+    "instructions": [
+      "Dirsekleri hafif bükülü tutun",
+      "Kolları ağrısız açıklıkta açın",
+      "Göğüs önünde birleştirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "chest-supported-dumbbell-row",
+    "userId": null,
+    "name": "Chest Supported Dumbbell Row",
+    "primaryMuscle": "Sırt",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Dumbbell",
+    "description": "Yatay çekiş ile sırt kaslarını geliştirir.",
+    "instructions": [
+      "Omurgayı nötr tutun",
+      "Dirsekleri geriye çekin",
+      "Yükü kontrollü bırakın"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "pendlay-row",
+    "userId": null,
+    "name": "Pendlay Row",
+    "primaryMuscle": "Sırt",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Barbell",
+    "description": "Yatay çekiş ile sırt kaslarını geliştirir.",
+    "instructions": [
+      "Omurgayı nötr tutun",
+      "Dirsekleri geriye çekin",
+      "Yükü kontrollü bırakın"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "single-arm-cable-row",
+    "userId": null,
+    "name": "Single Arm Cable Row",
+    "primaryMuscle": "Sırt",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Cable",
+    "description": "Yatay çekiş ile sırt kaslarını geliştirir.",
+    "instructions": [
+      "Omurgayı nötr tutun",
+      "Dirsekleri geriye çekin",
+      "Yükü kontrollü bırakın"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "seated-row-machine",
+    "userId": null,
+    "name": "Seated Row Machine",
+    "primaryMuscle": "Sırt",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Machine",
+    "description": "Yatay çekiş ile sırt kaslarını geliştirir.",
+    "instructions": [
+      "Omurgayı nötr tutun",
+      "Dirsekleri geriye çekin",
+      "Yükü kontrollü bırakın"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "alternating-dumbbell-curl",
+    "userId": null,
+    "name": "Alternating Dumbbell Curl",
+    "primaryMuscle": "Biceps",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Dumbbell",
+    "description": "Dirsek fleksörlerini çalıştırır.",
+    "instructions": [
+      "Üst kolu sabit tutun",
+      "Dirseği bükerek yükü kaldırın",
+      "Kontrollü indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "concentration-curl",
+    "userId": null,
+    "name": "Concentration Curl",
+    "primaryMuscle": "Biceps",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Dumbbell",
+    "description": "Dirsek fleksörlerini çalıştırır.",
+    "instructions": [
+      "Üst kolu sabit tutun",
+      "Dirseği bükerek yükü kaldırın",
+      "Kontrollü indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "reverse-barbell-curl",
+    "userId": null,
+    "name": "Reverse Barbell Curl",
+    "primaryMuscle": "Biceps",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Barbell",
+    "description": "Dirsek fleksörlerini çalıştırır.",
+    "instructions": [
+      "Üst kolu sabit tutun",
+      "Dirseği bükerek yükü kaldırın",
+      "Kontrollü indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "single-arm-cable-curl",
+    "userId": null,
+    "name": "Single Arm Cable Curl",
+    "primaryMuscle": "Biceps",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Cable",
+    "description": "Dirsek fleksörlerini çalıştırır.",
+    "instructions": [
+      "Üst kolu sabit tutun",
+      "Dirseği bükerek yükü kaldırın",
+      "Kontrollü indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "spider-curl",
+    "userId": null,
+    "name": "Spider Curl",
+    "primaryMuscle": "Biceps",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Dumbbell",
+    "description": "Dirsek fleksörlerini çalıştırır.",
+    "instructions": [
+      "Üst kolu sabit tutun",
+      "Dirseği bükerek yükü kaldırın",
+      "Kontrollü indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "dumbbell-kickback",
+    "userId": null,
+    "name": "Dumbbell Kickback",
+    "primaryMuscle": "Triceps",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Dumbbell",
+    "description": "Dirsek ekstansiyonu ile triceps kasını çalıştırır.",
+    "instructions": [
+      "Üst kolu sabit tutun",
+      "Dirseği kontrollü açın",
+      "Başlangıç konumuna yavaş dönün"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "single-arm-pushdown",
+    "userId": null,
+    "name": "Single Arm Pushdown",
+    "primaryMuscle": "Triceps",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Cable",
+    "description": "Dirsek ekstansiyonu ile triceps kasını çalıştırır.",
+    "instructions": [
+      "Üst kolu sabit tutun",
+      "Dirseği kontrollü açın",
+      "Başlangıç konumuna yavaş dönün"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "straight-bar-pushdown",
+    "userId": null,
+    "name": "Straight Bar Pushdown",
+    "primaryMuscle": "Triceps",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Cable",
+    "description": "Dirsek ekstansiyonu ile triceps kasını çalıştırır.",
+    "instructions": [
+      "Üst kolu sabit tutun",
+      "Dirseği kontrollü açın",
+      "Başlangıç konumuna yavaş dönün"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "triceps-extension-machine",
+    "userId": null,
+    "name": "Triceps Extension Machine",
+    "primaryMuscle": "Triceps",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Machine",
+    "description": "Dirsek ekstansiyonu ile triceps kasını çalıştırır.",
+    "instructions": [
+      "Üst kolu sabit tutun",
+      "Dirseği kontrollü açın",
+      "Başlangıç konumuna yavaş dönün"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "dumbbell-front-raise",
+    "userId": null,
+    "name": "Dumbbell Front Raise",
+    "primaryMuscle": "Omuz",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Dumbbell",
+    "description": "Omuz kaslarını kontrollü kaldırışla çalıştırır.",
+    "instructions": [
+      "Gövdeyi sabit tutun",
+      "Kolları ağrısız hareket açıklığında kaldırın",
+      "Yavaşça indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "cable-front-raise",
+    "userId": null,
+    "name": "Cable Front Raise",
+    "primaryMuscle": "Omuz",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Cable",
+    "description": "Omuz kaslarını kontrollü kaldırışla çalıştırır.",
+    "instructions": [
+      "Gövdeyi sabit tutun",
+      "Kolları ağrısız hareket açıklığında kaldırın",
+      "Yavaşça indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "lateral-raise-machine",
+    "userId": null,
+    "name": "Lateral Raise Machine",
+    "primaryMuscle": "Omuz",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Machine",
+    "description": "Omuz kaslarını kontrollü kaldırışla çalıştırır.",
+    "instructions": [
+      "Gövdeyi sabit tutun",
+      "Kolları ağrısız hareket açıklığında kaldırın",
+      "Yavaşça indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "bent-over-reverse-fly",
+    "userId": null,
+    "name": "Bent Over Reverse Fly",
+    "primaryMuscle": "Omuz",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Dumbbell",
+    "description": "Omuz kaslarını kontrollü kaldırışla çalıştırır.",
+    "instructions": [
+      "Gövdeyi sabit tutun",
+      "Kolları ağrısız hareket açıklığında kaldırın",
+      "Yavaşça indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "cable-reverse-fly",
+    "userId": null,
+    "name": "Cable Reverse Fly",
+    "primaryMuscle": "Omuz",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Cable",
+    "description": "Omuz kaslarını kontrollü kaldırışla çalıştırır.",
+    "instructions": [
+      "Gövdeyi sabit tutun",
+      "Kolları ağrısız hareket açıklığında kaldırın",
+      "Yavaşça indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "incline-push-up",
+    "userId": null,
+    "name": "Incline Push-Up",
+    "primaryMuscle": "Göğüs",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Incline Push-Up hareketi göğüs bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Elleri sağlam yüksek bir yüzeye koyun",
+      "Gövdeyi düz tutup göğsü yüzeye yaklaştırın",
+      "Yüzeyi iterek yükselin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "knee-push-up",
+    "userId": null,
+    "name": "Knee Push-Up",
+    "primaryMuscle": "Göğüs",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Knee Push-Up hareketi göğüs bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Dizleri yere koyun",
+      "Omuzdan dize düz hat oluşturun",
+      "Göğsü indirip itin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "diamond-push-up",
+    "userId": null,
+    "name": "Diamond Push-Up",
+    "primaryMuscle": "Triceps",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Diamond Push-Up hareketi triceps bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Elleri göğüs altında yakın yerleştirin",
+      "Dirsekleri kontrollü bükün",
+      "Yeri iterek yükselin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "pike-push-up",
+    "userId": null,
+    "name": "Pike Push-Up",
+    "primaryMuscle": "Omuz",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Pike Push-Up hareketi omuz bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Kalçayı yukarı kaldırın",
+      "Başı ellerin arasına doğru indirin",
+      "Yeri iterek yükselin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "reverse-snow-angel",
+    "userId": null,
+    "name": "Reverse Snow Angel",
+    "primaryMuscle": "Sırt",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Bodyweight",
+    "description": "Reverse Snow Angel hareketi sırt bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Yüzüstü yatın",
+      "Kolları yerden hafif kaldırıp yanlardan baş yönüne süpürün",
+      "Belinizi zorlamadan geri dönün"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "prone-y-raise",
+    "userId": null,
+    "name": "Prone Y Raise",
+    "primaryMuscle": "Sırt",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Bodyweight",
+    "description": "Prone Y Raise hareketi sırt bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Yüzüstü yatın",
+      "Kolları Y şeklinde uzatın",
+      "Omuzları kulaklara çekmeden kaldırıp indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "bird-dog",
+    "userId": null,
+    "name": "Bird Dog",
+    "primaryMuscle": "Karın",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Bird Dog hareketi karın bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Dört ayak pozisyonu alın",
+      "Karşı kol ve bacağı uzatın",
+      "Kalçayı döndürmeden geri dönün"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "dead-bug",
+    "userId": null,
+    "name": "Dead Bug",
+    "primaryMuscle": "Karın",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Dead Bug hareketi karın bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Sırtüstü yatıp dizleri kaldırın",
+      "Karşı kol ve bacağı uzatın",
+      "Belin konumunu koruyarak geri dönün"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "side-plank",
+    "userId": null,
+    "name": "Side Plank",
+    "primaryMuscle": "Karın",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Bodyweight",
+    "description": "Side Plank hareketi karın bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Dirseği omuz altına yerleştirin",
+      "Kalçayı kaldırın",
+      "Gövdeyi düz tutun"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "reverse-crunch",
+    "userId": null,
+    "name": "Reverse Crunch",
+    "primaryMuscle": "Karın",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Bodyweight",
+    "description": "Reverse Crunch hareketi karın bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Sırtüstü yatıp dizleri bükün",
+      "Kalçayı hafifçe yerden kaldırın",
+      "İvme kullanmadan indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "wall-sit",
+    "userId": null,
+    "name": "Wall Sit",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Isolation",
+    "equipment": "Bodyweight",
+    "description": "Wall Sit hareketi bacak bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Sırtı duvara yaslayın",
+      "Rahat bir diz açısına inin",
+      "Ayakları sabit tutarak bekleyin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "single-leg-glute-bridge",
+    "userId": null,
+    "name": "Single Leg Glute Bridge",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Single Leg Glute Bridge hareketi bacak bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Sırtüstü yatıp bir ayağı kaldırın",
+      "Diğer ayakla kalçayı yükseltin",
+      "Kalçayı döndürmeden indirin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "step-up",
+    "userId": null,
+    "name": "Step Up",
+    "primaryMuscle": "Bacak",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Step Up hareketi bacak bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Sağlam alçak bir basamağa bir ayağı koyun",
+      "Öndeki bacakla yükselin",
+      "Kontrollü inin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "mountain-climber",
+    "userId": null,
+    "name": "Mountain Climber",
+    "primaryMuscle": "Karın",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Mountain Climber hareketi karın bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Yüksek plank pozisyonu alın",
+      "Dizleri sırayla göğse yaklaştırın",
+      "Kalçayı dengede tutun"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "jumping-jack",
+    "userId": null,
+    "name": "Jumping Jack",
+    "primaryMuscle": "Diğer",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Jumping Jack hareketi diğer bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Ayakları yana açarken kolları kaldırın",
+      "Yumuşak iniş yapın",
+      "Başlangıca dönün"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "march-in-place",
+    "userId": null,
+    "name": "March in Place",
+    "primaryMuscle": "Diğer",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "March in Place hareketi diğer bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Dik durun",
+      "Dizleri sırayla rahat yüksekliğe kaldırın",
+      "Düzenli nefesle devam edin"
+    ],
+    "isCustom": false
+  },
+  {
+    "id": "chin-up",
+    "userId": null,
+    "name": "Chin Up",
+    "primaryMuscle": "Sırt",
+    "secondaryMuscles": [],
+    "category": "Compound",
+    "equipment": "Bodyweight",
+    "description": "Chin Up hareketi sırt bölgesinin kuvvet ve kontrolünü geliştirmeye yardımcı olur.",
+    "instructions": [
+      "Barı avuçlar size bakacak şekilde tutun",
+      "Dirsekleri aşağı çekerek yükselin",
+      "Kontrollü inin"
+    ],
+    "isCustom": false
+  },
 ];
