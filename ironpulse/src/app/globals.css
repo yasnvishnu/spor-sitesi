@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #f5f7fa;
+    --surface: #ffffff;
+    --surface-2: #eef2f6;
+    --border: #dde3ec;
+    --text: #0d1117;
+    --muted: #5a6578;
+    --accent: #65a30d;
+    --accent-hover: #4d7c0f;
+    --accent-fg: #ffffff;
+    --accent-soft: rgba(101, 163, 13, 0.12);
+    --success: #059669;
+    --warning: #d97706;
+    --danger: #dc2626;
+    --info: #0284c7;
+  }
+
+  html.dark {
+    --bg: #090b0e;
+    --surface: #111419;
+    --surface-2: #171c23;
+    --border: #232a35;
+    --text: #f3f5f8;
+    --muted: #8a94a6;
+    --accent: #b8ff3c;
+    --accent-hover: #c9ff66;
+    --accent-fg: #090b0e;
+    --accent-soft: rgba(184, 255, 60, 0.13);
+    --success: #34d399;
+    --warning: #fbbf24;
+    --danger: #f87171;
+    --info: #38bdf8;
+  }
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-2);
+  --color-border-subtle: var(--border);
+  --color-muted-text: var(--muted);
+  --color-lime-accent: var(--accent);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space), var(--font-jakarta), sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
+}
+
+* {
+  border-color: var(--border);
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-space), var(--font-jakarta), sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(138, 148, 166, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 255, 60, 0.45);
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(184, 255, 60, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(184, 255, 60, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(184, 255, 60, 0);
+  }
+}
+
+.animate-lime-pulse {
+  animation: pulse-ring 2s infinite;
+}
