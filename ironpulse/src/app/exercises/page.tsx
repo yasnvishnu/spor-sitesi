@@ -422,6 +422,15 @@ export default function ExercisesPage() {
                   </DialogDescription>
                 </DialogHeader>
                 <div className="space-y-4 text-sm">
+                  <div className="rounded-xl border border-[var(--border)] p-3 space-y-2">
+                    <h4 className="font-semibold">Benzer kas grubundaki hareketler</h4>
+                    <div className="flex flex-wrap gap-2">
+                      {allExercises.filter((ex) => ex.id !== detailExercise.id && ex.primaryMuscle === detailExercise.primaryMuscle && ex.category === detailExercise.category).slice(0, 8).map((ex) => (
+                        <button key={ex.id} type="button" className="rounded-lg border border-[var(--border)] px-2 py-1 text-xs" onClick={() => setDetailExercise(ex)}>{ex.name}</button>
+                      ))}
+                    </div>
+                    <a className="underline text-xs" href={`https://www.youtube.com/results?search_query=${encodeURIComponent(detailExercise.name + " exercise proper form")}`} target="_blank" rel="noopener noreferrer">Uygulama videosu ara (YouTube)</a>
+                  </div>
                   <p className="text-[var(--muted)] leading-relaxed">
                     {detailExercise.description}
                   </p>

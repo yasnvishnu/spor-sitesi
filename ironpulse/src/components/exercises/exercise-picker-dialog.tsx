@@ -29,6 +29,7 @@ interface ExercisePickerDialogProps {
   onSelect: (exercise: Exercise) => void;
   selectedIds?: string[];
   title?: string;
+  alternativeMuscle?: MuscleGroup;
 }
 
 export function ExercisePickerDialog({
@@ -36,6 +37,7 @@ export function ExercisePickerDialog({
   onOpenChange,
   onSelect,
   selectedIds = [],
+  alternativeMuscle,
   title = "Hareket Seç",
 }: ExercisePickerDialogProps) {
   const { allExercises } = useAppData();
@@ -47,7 +49,8 @@ export function ExercisePickerDialog({
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return allExercises.filter((ex) => {
-      if (muscle !== "Tümü" && ex.primaryMuscle !== muscle) return false;
+      if (alternativeMuscle && ex.primaryMuscle !== alternativeMuscle) return false;
+      if (!alternativeMuscle && muscle !== "Tümü" && ex.primaryMuscle !== muscle) return false;
       if (equipment !== "Tümü" && ex.equipment !== equipment) return false;
       if (category !== "Tümü" && ex.category !== category) return false;
       if (
@@ -60,7 +63,7 @@ export function ExercisePickerDialog({
       }
       return true;
     });
-  }, [allExercises, query, muscle, equipment, category]);
+  }, [allExercises, query, muscle, equipment, category, alternativeMuscle]);
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>

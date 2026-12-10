@@ -92,6 +92,7 @@ export default function WorkoutsPage() {
   } = useAppData();
 
   const [pickerOpen, setPickerOpen] = useState(false);
+  const [replacementId, setReplacementId] = useState<string | null>(null);
   const [autoRestEnabled, setAutoRestEnabled] = useState(true);
   const [blankTitle, setBlankTitle] = useState("Serbest Antrenman");
   const [historyQuery, setHistoryQuery] = useState("");
@@ -136,6 +137,15 @@ export default function WorkoutsPage() {
 
   function addExerciseToDraft(exercise: Exercise) {
     const prevPerf = getPreviousExercisePerformance(exercise.id);
+    if (replacementId) {
+      updateActiveDraft((prev) => ({ ...prev, exercises: prev.exercises.map((ex) =>
+        ex.id !== replacementId || ex.sets.some((set) => set.completed) ? ex : {
+          ...ex, exerciseId: exercise.id, exerciseName: exercise.name, primaryMuscle: exercise.primaryMuscle,
+          notes: null, sets: ex.sets.map((set) => ({ ...set, weightKg: 0, rpe: null, isPr: false, completed: false }))
+        }) }));
+      setReplacementId(null);
+      return;
+    }
     const newEx: WorkoutExercise = {
       id: uid(),
       exerciseId: exercise.id,
@@ -624,7 +634,8 @@ export default function WorkoutsPage() {
                                 )}
                               </div>
 
-                              <div className="flex items-center gap-2">
+                              <div className="flex items-center gap-2 flex-wrap">
+                                <Button variant="outline" disabled={ex.sets.some((set) => set.completed)} onClick={() => { setReplacementId(ex.id); setPickerOpen(true); }}>Hareketi değiştir</Button>
                                 <select
                                   aria-label="Dinlenme süresi"
                                   value={ex.restSeconds}
@@ -1083,10 +1094,11 @@ export default function WorkoutsPage() {
         {/* Exercise Picker Dialog */}
         <ExercisePickerDialog
           open={pickerOpen}
-          onOpenChange={setPickerOpen}
+          onOpenChange={(open) => { setPickerOpen(open); if (!open) setReplacementId(null); }}
+          alternativeMuscle={activeDraft?.exercises.find((ex) => ex.id === replacementId)?.primaryMuscle}
           onSelect={addExerciseToDraft}
           selectedIds={activeDraft?.exercises.map((e) => e.exerciseId) ?? []}
-          title="Antrenmana Hareket Ekle"
+          title={replacementId ? "Alternatif hareket seç" : "Antrenmana Hareket Ekle"}
         />
 
         {/* Workout History Detail & Edit Modal */}
